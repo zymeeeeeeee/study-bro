@@ -1,0 +1,9 @@
+{
+  // Tells Cloudflare how to run worker.js
+  "name": "study-bro",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "ai": { "binding": "AI" },
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }]
+}
